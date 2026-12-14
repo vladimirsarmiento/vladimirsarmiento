@@ -16,7 +16,7 @@
 ## About Me
 <picture> <img align="right" src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/Right_Side.gif?raw=true" width = 250px></picture>
 
-Over 2 years of experience as a Web Developer. I have participated in real-world projects for administrative systems, e-commerce, productivity tools, among others.
+Over 4 years of experience as a Web Developer. I have participated in real-world projects for administrative systems, e-commerce, productivity tools, among others.
 
 I stand out for my focus on user experience (UX) and my ability to adapt to existing projects, applying user interface (UI) design principles to create intuitive, accessible, and visually consistent solutions.
 
